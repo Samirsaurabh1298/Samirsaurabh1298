@@ -2,7 +2,7 @@
 
 **Frontend Engineer building AI-native web products** · React · TypeScript · LLM Integration · Web Performance · Bengaluru, India
 
-I build high-traffic web applications and AI-powered interfaces, and I care about the parts users feel: latency, accessibility, and UI that stays maintainable as a product grows. In the AI era the frontend is where models meet people, so I focus on making LLM features feel fast, trustworthy and useful. 4.8 years at [Mahindra First Choice Wheels](http://www.mahindrafirstchoice.com/), where I led frontend for production apps serving 300K+ monthly users.
+I build high-traffic web applications and AI-powered interfaces, and I care about the parts users feel: latency, accessibility, and UI that stays maintainable as a product grows. In the AI era the frontend is where models meet people, so I focus on making LLM features feel fast, trustworthy and useful. 4+ years at [Mahindra First Choice Wheels](http://www.mahindrafirstchoice.com/), where I led frontend for production apps serving 300K+ monthly users.
 
 [Portfolio](https://samir-personal-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/samir-saurabh-69b333175/) · [Email](mailto:samirverma411@gmail.com)
 

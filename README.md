@@ -24,7 +24,7 @@ I build high-traffic web applications and AI-powered interfaces, and I care abou
 - **Real-time and data-heavy interfaces.** WebSocket-driven live views, dashboards and charting.
 - **Accessibility and resilience.** Keyboard and screen-reader support, reduced-motion handling, and graceful failure states.
 - **AI-native interfaces.** Chat and voice assistants, streaming responses, loading and failure states for non-deterministic output, and prompt design that keeps answers grounded in real data.
-- **LLM integration.** Calling model APIs through a server-side proxy so keys stay private, with rate limiting and graceful fallbacks.
+- **LLM integration.** Calling model APIs through a server-side edge proxy so keys stay private, with streaming responses.
 - **AI-assisted engineering.** Using coding agents (Claude Code) for scaffolding, refactors and review, while keeping tests, types and human review as the quality bar.
 
 ## Selected work
